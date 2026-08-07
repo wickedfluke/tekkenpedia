@@ -1,6 +1,9 @@
 import { Character } from '../models/character.model';
 import { FightingStyle, GameTitle, Nationality } from '../models/enums';
 
+const TEKKEN_1_MANUAL_SOURCE =
+  'Manuale di istruzioni "Tekken" (PlayStation, USA, SLUS-00006) — Namco Hometek Inc. / Namco Ltd., 1995.';
+
 export const CHARACTERS: Character[] = [
   {
     id: 'heihachi-mishima',
@@ -71,11 +74,14 @@ export const CHARACTERS: Character[] = [
     infobox: {
       fullName: 'Kazuya Mishima',
       birthday: '20 giugno',
+      age: '26',
       height: '181 cm',
-      weight: '79 kg',
-      bloodType: 'A',
-      hobby: 'Nessuno',
-      occupation: 'Presidente della G Corporation',
+      weight: '76 kg',
+      bloodType: 'AB',
+      likes: "Gli sguardi pieni d'odio di suo padre",
+      hobby: 'Collezionare scarpe da ginnastica',
+      occupation:
+        'Creare problemi a suo padre (essendo figlio di una famiglia facoltosa, non ha mai mancanza di denaro)',
       nationality: Nationality.Japanese,
       fightingStyle: [FightingStyle.MishimaStyleFighting],
       stance: 'Mishima-style',
@@ -89,7 +95,9 @@ export const CHARACTERS: Character[] = [
         body: [
           'Da bambino viene gettato da Heihachi in un burrone come test di forza; sopravvive grazie a un patto con un\'entità demoniaca nota come il Gene del Diavolo.',
           'Cresciuto nell\'odio, entra nel primo torneo del Pugno di Ferro per vendicarsi del padre e sconfiggerlo in finale, gettandolo a sua volta dalla stessa scogliera.',
+          'Dal manuale originale: "Figlio dal sangue freddo di una famiglia illustre. Figlio maggiore di Heihachi Mishima, a capo della Mishima Zaibatsu, sponsor del torneo. La sua partecipazione al torneo ha lo scopo di innescare un colpo di stato su scala mondiale dopo aver causato la morte di suo padre. La cicatrice sul petto fu causata dal padre stesso, che lo gettò in un burrone all\'età di cinque anni."',
         ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
       {
         game: GameTitle.Tekken2,
@@ -371,7 +379,14 @@ export const CHARACTERS: Character[] = [
     ],
     infobox: {
       fullName: 'Paul Phoenix',
-      occupation: 'Lottatore freelance',
+      age: '25',
+      height: '187 cm',
+      weight: '81 kg',
+      bloodType: 'O',
+      likes: 'La pizza',
+      hobby: 'Motociclette',
+      occupation:
+        'Disoccupato (lavora come guardia del corpo o lottatore di strada solo quando finisce i soldi)',
       nationality: Nationality.American,
       fightingStyle: [FightingStyle.Judo],
     },
@@ -384,7 +399,9 @@ export const CHARACTERS: Character[] = [
         body: [
           'Paul partecipa al primo torneo del Pugno di Ferro spinto solo dalla voglia di dimostrare di essere il lottatore più forte al mondo.',
           'Diventa amico rivale di Marshall Law, con cui condividerà per decenni una competizione leale fatta di rivincite e sfide.',
+          'Dal manuale originale: "È un focoso combattente corpo a corpo americano che ama allenarsi e conosce le arti marziali. In passato ha combattuto contro Kazuya terminando in parità e lo considera, unilateralmente, il suo rivale. Ritiene che il suo vero io emerga soprattutto quando combatte, e partecipa a questo torneo per cercare avversari più forti."',
         ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
     ],
   },
@@ -400,9 +417,16 @@ export const CHARACTERS: Character[] = [
     ],
     infobox: {
       fullName: 'Marshall Law',
-      occupation: 'Proprietario di un ristorante, insegnante di arti marziali',
+      age: '25',
+      height: '179 cm',
+      weight: '69 kg',
+      bloodType: 'B',
+      likes: 'Il denaro',
+      hobby: 'Pesca',
+      occupation:
+        'Lavora in un ristorante cinese, dove è anche istruttore assistente in una scuola di arti marziali',
       nationality: Nationality.American,
-      fightingStyle: [FightingStyle.ChineseMartialArts],
+      fightingStyle: [FightingStyle.MartialArts],
     },
     relatedCharacterIds: ['paul-phoenix'],
     synopses: [
@@ -413,7 +437,9 @@ export const CHARACTERS: Character[] = [
         body: [
           'Law partecipa al torneo con l\'obiettivo, tanto pragmatico quanto sincero, di vincere il montepremi per aprire il proprio ristorante.',
           'La sua rivalità amichevole con Paul Phoenix diventa uno dei rapporti più duraturi e leali dell\'intera saga.',
+          'Dal manuale originale: "Il leggendario drago. Lavora in un ristorante di Chinatown a San Francisco, sognando di aprire una propria scuola di arti marziali. È un maestro di arti marziali. Partecipa a questo torneo per aprire la propria scuola con i soldi del premio e, allo stesso tempo, per diventare famoso in tutto il mondo."',
         ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
     ],
   },
@@ -429,10 +455,15 @@ export const CHARACTERS: Character[] = [
     ],
     infobox: {
       fullName: 'Nina Williams',
-      weight: 'Segreto',
-      occupation: 'Assassina professionista',
+      age: '20',
+      height: '161 cm',
+      weight: '49 kg',
+      bloodType: 'A',
+      likes: 'Tom di "Tom & Jerry", il tè con latte e lo scotch',
+      hobby: 'Viaggiare',
+      occupation: 'Assassinio',
       nationality: Nationality.Irish,
-      fightingStyle: [FightingStyle.Aikido],
+      fightingStyle: [FightingStyle.KoppoAikido],
     },
     relatedCharacterIds: ['steve-fox'],
     synopses: [
@@ -443,7 +474,9 @@ export const CHARACTERS: Character[] = [
         body: [
           'Nina partecipa al primo torneo con la copertura perfetta per portare a termine un incarico come assassina professionista.',
           'La sua rivalità con la sorella Anna proseguirà per l\'intera saga, intrecciandosi con gli intrighi della Mishima Zaibatsu.',
+          'Dal manuale originale: "Un\'assassina silenziosa. Ha imparato le tecniche di assassinio da suo padre e quelle di aikido, per autodifesa, da sua madre: per questo possiede un senso della lotta eccezionale. È stata inviata per assassinare Heihachi Mishima, sponsor del torneo, ma le sue vere intenzioni non sono chiare."',
         ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
     ],
   },
@@ -458,7 +491,13 @@ export const CHARACTERS: Character[] = [
       GameTitle.TekkenTagTournament2, GameTitle.Tekken7, GameTitle.Tekken8,
     ],
     infobox: {
-      occupation: 'Lottatore professionista, gestore di un orfanotrofio',
+      age: '30',
+      height: '190 cm',
+      weight: '85 kg',
+      bloodType: 'A',
+      likes: 'I giaguari (l\'animale)',
+      hobby: 'Osservare i sorrisi dei bambini',
+      occupation: 'A parte il wrestling professionistico, è un mistero',
       nationality: Nationality.Mexican,
       fightingStyle: [FightingStyle.ProfessionalWrestling],
     },
@@ -470,7 +509,9 @@ export const CHARACTERS: Character[] = [
         body: [
           'Cresciuto in un orfanotrofio, King indossa una maschera da giaguaro e diventa un lottatore professionista per sostenerne economicamente le attività.',
           'Il nome e la maschera di King verranno tramandati nel corso della saga, mantenendo viva l\'identità del personaggio anche oltre la singola persona.',
+          'Dal manuale originale: "Un misterioso lottatore mascherato. È un giovane eccezionale che di solito si prende cura degli orfani. Tuttavia, una volta indossata la maschera, si trasforma in un lottatore mascherato estremamente forte che nessuno può fermare. Partecipa al torneo per ottenere i fondi necessari a fondare un orfanotrofio. In passato era lui stesso un orfano, accolto da una famiglia gentile."',
         ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
     ],
   },
@@ -485,9 +526,15 @@ export const CHARACTERS: Character[] = [
       GameTitle.TekkenTagTournament2, GameTitle.Tekken7, GameTitle.Tekken8,
     ],
     infobox: {
-      occupation: 'Capo del clan Manji',
+      age: '?',
+      height: '178 cm',
+      weight: '63 kg',
+      bloodType: 'O',
+      likes: 'I videogiochi',
+      hobby: 'Guardare gli incontri di sumo',
+      occupation: 'Capo della banda di ladri "Gruppo Manji"',
       nationality: Nationality.Japanese,
-      fightingStyle: [FightingStyle.ManjiSpecialForcesTaijutsu, FightingStyle.Swordsmanship],
+      fightingStyle: [FightingStyle.ManjiStyleJujitsu],
     },
     synopses: [
       {
@@ -497,7 +544,9 @@ export const CHARACTERS: Character[] = [
         body: [
           'Leader del clan Manji, un gruppo che ruba ai corrotti per aiutare i più deboli, Yoshimitsu partecipa al torneo con l\'obiettivo di infiltrarsi nella Mishima Zaibatsu.',
           'La sua identità, come quella di King, viene tramandata di generazione in generazione all\'interno del clan.',
+          'Dal manuale originale: "Un ninja venuto dallo spazio, nonché capo della banda di ladri conosciuta come il \'Gruppo Manji\'. Il Gruppo Manji ruba solo da chi trae profitto da attività disoneste: sono un gruppo di novelli Robin Hood che restituiscono la refurtiva ai poveri. Pur partecipando al torneo come esca per se stesso, il suo vero scopo è far sì che i suoi sottoposti rubino i fondi operativi del torneo."',
         ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
     ],
   },
@@ -606,6 +655,70 @@ export const CHARACTERS: Character[] = [
           'Dopo che il dojo di famiglia viene distrutto da un rivale, Asuka entra nel torneo per riportare giustizia e ripristinarne l\'onore.',
           'Il suo cognome e il suo stile di combattimento lasciano intendere un legame di sangue, mai del tutto chiarito, con Jun Kazama.',
         ],
+      },
+    ],
+  },
+  {
+    id: 'jack',
+    name: 'Jack',
+    imageUrl: '/images/characters/jack.jpg',
+    debutGame: GameTitle.Tekken1,
+    games: [GameTitle.Tekken1],
+    infobox: {
+      fullName: 'Jack',
+      age: '3',
+      height: '235 cm',
+      weight: '168 kg',
+      bloodType: 'Plutonio',
+      likes: 'I centri di ricambi ad Akihabara',
+      hobby: 'Fare la revisione a se stesso',
+      occupation: 'Normalmente lavora in una fabbrica di rottami metallici',
+      nationality: Nationality.Russian,
+      fightingStyle: [FightingStyle.PowerFighter],
+    },
+    synopses: [
+      {
+        game: GameTitle.Tekken1,
+        summary: 'Un super robot da combattimento sovietico, inviato per eliminare Kazuya e i suoi piani di colpo di stato.',
+        isCanonical: true,
+        body: [
+          'Jack è una super macchina da massacro militare, un super robot assassino sviluppato dall\'ex Unione Sovietica.',
+          'I militari russi vengono a conoscenza dei piani di colpo di stato mondiale di Kazuya e inviano subito Jack al torneo per eliminarlo. Solo un robot poteva vantare attacchi tanto violenti e una potenza così mostruosa.',
+          'Dal manuale originale: "Una super macchina da massacro militare e un super robot assassino sviluppato dall\'ex Unione Sovietica. I militari russi vennero subito a conoscenza dei piani di colpo di stato mondiale di Kazuya e inviarono Jack al torneo per eliminarlo. Solo un robot poteva vantare attacchi così violenti e una potenza così mostruosa."',
+        ],
+        source: TEKKEN_1_MANUAL_SOURCE,
+      },
+    ],
+  },
+  {
+    id: 'michelle-chang',
+    name: 'Michelle Chang',
+    imageUrl: '/images/characters/michelle-chang.jpg',
+    debutGame: GameTitle.Tekken1,
+    games: [GameTitle.Tekken1],
+    infobox: {
+      fullName: 'Michelle Chang',
+      age: '18',
+      height: '163 cm',
+      weight: '53 kg',
+      bloodType: 'B',
+      likes: 'I bufali',
+      hobby: 'La caccia',
+      occupation: 'Disoccupata: continua a girovagare in cerca di vendetta',
+      nationality: Nationality.American,
+      fightingStyle: [FightingStyle.ChineseMartialArts],
+    },
+    synopses: [
+      {
+        game: GameTitle.Tekken1,
+        summary: 'Figlia di una donna nativa americana e di un uomo di Hong Kong, cerca vendetta contro Heihachi Mishima.',
+        isCanonical: true,
+        body: [
+          'Questa lottatrice errante è figlia di una donna nativa americana e di un uomo di Hong Kong, inviato da Heihachi Mishima alla ricerca di un antico tesoro su un territorio nativo americano.',
+          'Il giorno del suo diciottesimo compleanno, sua madre le rivela che il padre è stato ucciso dagli uomini di Heihachi. Michelle partecipa al torneo per vendicarsi di "Mishima".',
+          'Dal manuale originale: "Questa lottatrice errante è la figlia di una donna nativa americana e di un uomo di Hong Kong, inviato da Heihachi Mishima per trovare un antico tesoro su un territorio nativo americano. Il giorno del suo diciottesimo compleanno ha saputo da sua madre che suo padre era stato ucciso dagli uomini di Heihachi. Partecipa al torneo per vendicarsi di \'Mishima\'."',
+        ],
+        source: TEKKEN_1_MANUAL_SOURCE,
       },
     ],
   },

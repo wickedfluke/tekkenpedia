@@ -8,6 +8,7 @@ export interface CharacterInfobox {
   height?: string;
   weight?: string;
   bloodType?: string;
+  likes?: string;
   hobby?: string;
   occupation?: string;
   nationality: Nationality;

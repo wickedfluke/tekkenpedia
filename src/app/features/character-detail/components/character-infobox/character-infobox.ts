@@ -25,11 +25,13 @@ export class CharacterInfobox {
     const entries: Array<[string, string | undefined]> = [
       ['Nome completo', infobox.fullName],
       ['Compleanno', infobox.birthday],
+      ['Età', infobox.age],
       ['Altezza', infobox.height],
       ['Peso', infobox.weight],
       ['Gruppo sanguigno', infobox.bloodType],
       ['Nazionalità', infobox.nationality],
       ['Stile di combattimento', infobox.fightingStyle.join(', ')],
+      ['Preferenze', infobox.likes],
       ['Hobby', infobox.hobby],
       ['Occupazione', infobox.occupation],
     ];

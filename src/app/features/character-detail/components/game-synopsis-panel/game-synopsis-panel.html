@@ -26,6 +26,9 @@
       @for (paragraph of synopsis.body; track paragraph) {
         <p>{{ paragraph }}</p>
       }
+      @if (synopsis.source) {
+        <p class="game-tabs__source text-muted">Fonte: {{ synopsis.source }}</p>
+      }
     </div>
   }
 </div>

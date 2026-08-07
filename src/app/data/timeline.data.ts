@@ -18,7 +18,10 @@ export const TIMELINE_EVENTS: TimelineEvent[] = [
     title: 'Primo King of Iron Fist Tournament',
     description:
       'Heihachi indice il primo torneo per trovare un erede degno della Mishima Zaibatsu. Kazuya lo vince e lo getta a sua volta dalla scogliera.',
-    relatedCharacterIds: ['heihachi-mishima', 'kazuya-mishima', 'paul-phoenix', 'marshall-law', 'nina-williams', 'king', 'yoshimitsu'],
+    relatedCharacterIds: [
+      'heihachi-mishima', 'kazuya-mishima', 'paul-phoenix', 'marshall-law',
+      'nina-williams', 'king', 'yoshimitsu', 'jack', 'michelle-chang',
+    ],
   },
   {
     id: 'second-king-of-iron-fist',

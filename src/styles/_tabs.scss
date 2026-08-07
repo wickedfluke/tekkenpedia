@@ -42,4 +42,12 @@
       max-width: 68ch;
     }
   }
+
+  &__source {
+    font-size: 0.8rem;
+    font-style: italic;
+    border-top: 1px solid var(--color-border);
+    padding-top: var(--space-2);
+    margin-top: var(--space-4);
+  }
 }

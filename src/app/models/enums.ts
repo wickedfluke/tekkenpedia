@@ -27,9 +27,11 @@ export enum FightingStyle {
   Baguazhang = 'Baguazhang',
   Taekwondo = 'Taekwondo',
   Ssangsudo = 'Ssangsudo',
-  ManjiSpecialForcesTaijutsu = 'Manji Special Forces Taijutsu',
   KenpoKarate = 'Kenpo Karate',
-  Swordsmanship = 'Swordsmanship',
+  ManjiStyleJujitsu = 'Manji-Style Jujitsu',
+  KoppoAikido = 'Koppo Techniques + Aikido',
+  MartialArts = 'Martial Arts',
+  PowerFighter = 'Power Fighter (Sheer Force)',
   Unknown = 'Unknown',
 }
 
@@ -42,6 +44,7 @@ export enum Nationality {
   British = 'British',
   Irish = 'Irish',
   Swedish = 'Swedish',
+  Russian = 'Russian',
   Unknown = 'Unknown',
 }
 

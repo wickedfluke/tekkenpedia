@@ -5,4 +5,5 @@ export interface GameSynopsisEntry {
   summary: string;
   body: string[];
   isCanonical?: boolean;
+  source?: string;
 }
