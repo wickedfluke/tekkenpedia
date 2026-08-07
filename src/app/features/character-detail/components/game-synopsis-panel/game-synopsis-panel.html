@@ -1,0 +1,31 @@
+<div class="game-tabs">
+  <div class="game-tabs__list" role="tablist" aria-label="Sinossi per gioco">
+    @for (entry of orderedSynopses(); track entry.game; let i = $index) {
+      <button
+        type="button"
+        role="tab"
+        class="game-tabs__tab"
+        [id]="'tab-' + entry.game"
+        [attr.aria-selected]="isActive(i)"
+        [attr.aria-controls]="'panel-' + entry.game"
+        (click)="selectTab(i)"
+      >
+        {{ gameLabel(entry) }}
+      </button>
+    }
+  </div>
+
+  @if (activeSynopsis(); as synopsis) {
+    <div
+      class="game-tabs__panel"
+      role="tabpanel"
+      [id]="'panel-' + synopsis.game"
+      [attr.aria-labelledby]="'tab-' + synopsis.game"
+    >
+      <p class="text-muted"><em>{{ synopsis.summary }}</em></p>
+      @for (paragraph of synopsis.body; track paragraph) {
+        <p>{{ paragraph }}</p>
+      }
+    </div>
+  }
+</div>

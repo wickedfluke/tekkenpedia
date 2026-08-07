@@ -1,0 +1,14 @@
+<div class="wiki-page">
+  <h1>Albero genealogico Mishima</h1>
+  <p class="text-muted">
+    La discendenza della famiglia Kazama-Mishima. Clicca su un nome per aprire la pagina del personaggio.
+  </p>
+
+  <div class="family-tree">
+    <ul class="tree-node__children family-tree__root">
+      @for (root of roots; track root.characterId; let first = $first; let last = $last; let count = $count) {
+        <app-family-tree-node [node]="root" [isFirst]="first" [isLast]="last" [isOnly]="count === 1" />
+      }
+    </ul>
+  </div>
+</div>

@@ -1,0 +1,16 @@
+<article class="timeline-card">
+  @if (gameLabel(); as label) {
+    <span class="timeline-card__badge">{{ label }}</span>
+  }
+  <h3 class="timeline-card__title">{{ event().title }}</h3>
+  <p>{{ event().description }}</p>
+
+  @if (relatedCharacters().length) {
+    <p class="timeline-card__related text-muted">
+      Personaggi coinvolti:
+      @for (character of relatedCharacters(); track character.id; let last = $last) {
+        <a [routerLink]="['/characters', character.id]">{{ character.name }}</a>{{ last ? '' : ', ' }}
+      }
+    </p>
+  }
+</article>

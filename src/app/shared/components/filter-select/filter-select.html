@@ -1,0 +1,9 @@
+<label class="filter-select">
+  <span class="filter-select__label">{{ label() }}</span>
+  <select class="filter-select__input" [(ngModel)]="value">
+    <option value="">Tutti</option>
+    @for (option of options(); track option.value) {
+      <option [value]="option.value">{{ option.label }}</option>
+    }
+  </select>
+</label>

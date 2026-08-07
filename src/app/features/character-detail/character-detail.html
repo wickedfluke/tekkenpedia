@@ -1,0 +1,21 @@
+@if (character(); as c) {
+  <div class="wiki-page character-detail-layout">
+    <div class="character-detail-layout__main">
+      <h1>{{ c.name }}</h1>
+      @if (c.aliases?.length) {
+        <p class="text-muted">Conosciuto anche come: {{ c.aliases!.join(', ') }}</p>
+      }
+
+      <h2 class="wiki-section-heading">Sinossi</h2>
+      <app-game-synopsis-panel [character]="c" />
+    </div>
+
+    <app-character-infobox [character]="c" />
+  </div>
+} @else {
+  <div class="wiki-page">
+    <h1>Personaggio non trovato</h1>
+    <p>Il personaggio richiesto non esiste nel database di Tekkenpedia.</p>
+    <a routerLink="/characters">&larr; Torna alla lista dei personaggi</a>
+  </div>
+}

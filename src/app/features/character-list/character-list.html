@@ -1,0 +1,25 @@
+<div class="wiki-page">
+  <h1>Personaggi</h1>
+  <p class="text-muted">Sfoglia il roster completo di Tekken: usa la ricerca o i filtri per trovare un personaggio.</p>
+
+  <div class="character-list__toolbar">
+    <app-search-bar
+      class="character-list__search"
+      placeholder="Cerca per nome..."
+      [(value)]="filters.searchTerm"
+    />
+    <app-filter-select label="Gioco di debutto" [options]="filters.debutGameOptions()" [(value)]="filters.debutGame" />
+    <app-filter-select label="Stile di combattimento" [options]="filters.fightingStyleOptions()" [(value)]="filters.fightingStyle" />
+    <app-filter-select label="Nazionalità" [options]="filters.nationalityOptions()" [(value)]="filters.nationality" />
+  </div>
+
+  @if (filters.filtered().length) {
+    <div class="character-list__grid">
+      @for (character of filters.filtered(); track character.id) {
+        <app-character-card [character]="character" />
+      }
+    </div>
+  } @else {
+    <p class="text-muted">Nessun personaggio corrisponde ai filtri selezionati.</p>
+  }
+</div>

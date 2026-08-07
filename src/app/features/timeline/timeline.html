@@ -1,0 +1,12 @@
+<div class="wiki-page">
+  <h1>Timeline della storyline</h1>
+  <p class="text-muted">Gli eventi principali della saga Tekken in ordine cronologico narrativo.</p>
+
+  <ol class="timeline">
+    @for (event of events; track event.id) {
+      <li class="timeline__item">
+        <app-timeline-event-card [event]="event" />
+      </li>
+    }
+  </ol>
+</div>

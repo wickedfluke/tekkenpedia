@@ -1,0 +1,36 @@
+<aside class="infobox">
+  <div class="infobox__header">
+    <h2 class="infobox__name">{{ character().name }}</h2>
+  </div>
+
+  <div class="infobox__image-wrap">
+    <img
+      class="infobox__image"
+      appImgFallback
+      [src]="character().imageUrl"
+      [alt]="character().name"
+    />
+  </div>
+
+  <table class="infobox__table">
+    <tbody>
+      @for (row of rows(); track row.label) {
+        <tr class="infobox__row">
+          <th class="infobox__key" scope="row">{{ row.label }}</th>
+          <td class="infobox__value">{{ row.value }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+
+  @if (relatedCharacters().length) {
+    <div class="infobox__related">
+      <h3 class="infobox__related-title">Personaggi collegati</h3>
+      <ul class="infobox__related-list">
+        @for (related of relatedCharacters(); track related.id) {
+          <li><a [routerLink]="['/characters', related.id]">{{ related.name }}</a></li>
+        }
+      </ul>
+    </div>
+  }
+</aside>

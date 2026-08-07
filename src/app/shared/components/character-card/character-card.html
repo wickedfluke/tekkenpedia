@@ -1,0 +1,6 @@
+<a class="character-card" [routerLink]="['/characters', character().id]">
+  <span class="character-card__badge">{{ debutLabel() }}</span>
+  <img class="character-card__image" appImgFallback [src]="character().imageUrl" [alt]="character().name" />
+  <span class="character-card__name">{{ character().name }}</span>
+  <span class="character-card__style text-muted">{{ character().infobox.fightingStyle.join(', ') }}</span>
+</a>

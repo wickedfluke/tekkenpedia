@@ -1,0 +1,27 @@
+.timeline-card {
+  text-align: left;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-3) var(--space-4);
+}
+
+.timeline-card__badge {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  padding: 2px 8px;
+  border-radius: var(--radius);
+  margin-bottom: var(--space-2);
+}
+
+.timeline-card__title {
+  margin: 0 0 var(--space-2);
+  font-size: 1.1rem;
+}
+
+.timeline-card__related a {
+  margin-right: var(--space-1);
+}

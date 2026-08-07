@@ -1,0 +1,12 @@
+.family-tree {
+  overflow-x: auto;
+  padding: var(--space-4) 0;
+}
+
+.family-tree__root {
+  padding-top: 0;
+
+  &::before {
+    display: none;
+  }
+}

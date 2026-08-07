@@ -1,0 +1,45 @@
+.game-tabs {
+  &__list {
+    display: flex;
+    gap: var(--space-1);
+    overflow-x: auto;
+    border-bottom: 2px solid var(--color-border);
+    margin-bottom: var(--space-4);
+    scrollbar-width: thin;
+  }
+
+  &__tab {
+    flex: 0 0 auto;
+    background: none;
+    border: none;
+    color: var(--color-text-muted);
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+    padding: var(--space-2) var(--space-3);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+      color: var(--color-text);
+    }
+
+    &[aria-selected='true'] {
+      color: var(--color-text);
+      border-bottom-color: var(--color-primary);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: -2px;
+    }
+  }
+
+  &__panel {
+    p {
+      max-width: 68ch;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+:root {
+  --color-bg: #0b0b0c;
+  --color-surface: #161617;
+  --color-surface-alt: #1e1e20;
+  --color-primary: #c8102e;
+  --color-primary-dark: #8f0b21;
+  --color-primary-glow: rgba(200, 16, 46, 0.35);
+  --color-text: #e9e9ea;
+  --color-text-muted: #a1a1a4;
+  --color-border: #2c2c2f;
+  --color-link: #ff4d5e;
+  --color-link-visited: #d1465a;
+
+  --font-heading: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+
+  --content-max-width: 1200px;
+  --infobox-width: 320px;
+  --radius: 4px;
+}

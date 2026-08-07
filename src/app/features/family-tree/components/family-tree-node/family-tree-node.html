@@ -1,0 +1,24 @@
+<li
+  class="tree-node"
+  [class.tree-node--first]="isFirst()"
+  [class.tree-node--last]="isLast()"
+  [class.tree-node--only]="isOnly()"
+>
+  <div class="tree-node__couple">
+    @if (character(); as c) {
+      <a class="tree-node__card" [routerLink]="['/characters', c.id]">{{ c.name }}</a>
+    }
+    @if (spouse(); as s) {
+      <span class="tree-node__link-symbol" aria-hidden="true">&#9829;</span>
+      <a class="tree-node__card tree-node__card--spouse" [routerLink]="['/characters', s.id]">{{ s.name }}</a>
+    }
+  </div>
+
+  @if (children().length) {
+    <ul class="tree-node__children">
+      @for (child of children(); track child.characterId; let first = $first; let last = $last; let count = $count) {
+        <app-family-tree-node [node]="child" [isFirst]="first" [isLast]="last" [isOnly]="count === 1" />
+      }
+    </ul>
+  }
+</li>
